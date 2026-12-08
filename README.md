@@ -5,7 +5,7 @@
 
 # ✨ PatienceWantae123
 
-### 🌍 FROM AFRICA TO THE STARS 🌌
+### 🌍 FROM EARTH TO THE STARS 🌌
 
 *Born of the Earth. Drawn to the Unknown.*
 
