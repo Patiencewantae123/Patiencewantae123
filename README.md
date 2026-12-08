@@ -2,22 +2,6 @@
 <h1 align="center">
   👋 Hey there! I'm
   <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=35&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=350&lines=Patiencewantae123+%F0%9F%92%96" alt="Patiencewantae123"/>
-</h1>
-
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcW42bnlwcDQxN2I0cXp4d2xoeGx1dDFuaWtqc2w5Y2FkZmFqOHN6cCZlcD12MV9pbnRlcm5hbGZfYnlfaWQmY3Q9Zw/iD1QQCbrl548I31Qww/giphy.gif" width="170" alt="Focused"/>
-  <img src="https://media.giphy.com/media/l0HlvtIPzPdt2usKs/giphy.gif" width="170" alt="Serious"/>
-</p>
-
-<p align="center">
-  <img src="https://media1.tenor.com/m/KG-j48r7X4MAAAAd/typing-keyboard.gif" width="180" alt="Typing on laptop"/>
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/10JhviFuU2gWD6/giphy.gif" width="140" alt="Laughing"/>
-  <img src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" width="140" alt="Goofy"/>
-  <img src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" width="140" alt="Thinking"/>
-</p>
 
 <p align="center">
   💖 ✨ 🌸 🎀
