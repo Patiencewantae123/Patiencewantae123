@@ -4,11 +4,15 @@
 <!-- AFROFUTURISM x AI x SPACE EXPLORATION                   -->
 <!-- ====================================================== -->
 
+
 <div align="center">
 
-<img src="assets/patience-cosmos.gif" width="100%" alt="PatienceWantae123 African Afrofuturist cosmic universe"/>
+<img src="https://raw.githubusercontent.com/PatienceWantae123/PatienceWantae123/main/patience-cosmos.gif"
+     width="100%"
+     alt="PatienceWantae123 African Cosmic Universe"/>
 
-<br/>
+</div>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&duration=3000&pause=1000&color=D5A441&center=true&vCenter=true&width=750&lines=PatienceWantae123;AFRICAN+FUTURIST;COSMIC+EXPLORER;AI+%26+TECHNOLOGY+ENTHUSIAST;BUILDING+BEYOND+LIMITS" alt="Typing animation"/>
 
